@@ -119,7 +119,7 @@ I am **Cheryl Goh Sek Qing**, a **Bachelor of Computer Science (Computer Network
 <a href=https://www.linkedin.com/in/cherylgohutmjb?utm_source=share_via&utm_content=profile&utm_medium=member_ios>
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
 </a>
-<a href= gohcheryl06@gmail.com >
+<a href="mailto:gohcheryl06@gmail.com">
   <img src="https://img.shields.io/badge/Email-Reach%20Out-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
 </a>
 
